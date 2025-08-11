@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+    --font-special: "Almendra", serif;
+    --font-usual: "Roboto", sans-serif;
+
+    --animate-carousel: carousel 10s linear infinite;
+    --animate-combos: combos 1s 1s linear infinite;
+    
+
+    @keyframes carousel {
+        from{
+            transform: translateX(0)
+
+        }
+        to{
+            transform: translateX(-100%)
+        }
+    }
+
+    @keyframes combos {
+        to{
+            transform: translateX(-100%)
+        }
+    }
+}
